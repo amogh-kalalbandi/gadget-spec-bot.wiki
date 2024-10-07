@@ -63,17 +63,17 @@ Note: This LLM is not tested to 100%. The LLM sometimes assumes an extra questio
 #### If you do not have make command in the local, then follow the steps mentioned below to setup the project in local.
 
 1. If you do not have make command in your local. Then open a terminal window. cd to the directory where the project is cloned and Run the following command
-
+```
     docker-compose up -d --build
-
+```
 The above takes around 10 minutes to build all docker containers. Then follow the instructions in the above section from point 4 to point 12.
 
 2. Once you complete step 12. You can open a new terminal and run the following commands to start the flask server.
-
+```
     pipenv shell
     pipenv install --system --deploy
     python encode_server/input_encoder.py
-
+```
 This should start a Flask server at [Flask server](http:://localhost:5000/). Then continue with next steps from Step 14 of above section.
 
 
