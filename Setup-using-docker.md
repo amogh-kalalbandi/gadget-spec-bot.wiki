@@ -4,7 +4,9 @@ The project uses docker containers to setup the services required. The docker ha
 
 Steps to setup the project in local:
 
-#### If you have installed make command mentioned in the home page. Then you can run the following commands to setup the project in local.
+#### Setup with Make
+
+If you have installed make command mentioned in the home page. Then you can run the following commands to setup the project in local.
 
 1. Open a new terminal window.
 2. copy and paste or execute the following command in the terminal window
@@ -60,7 +62,9 @@ This should start a Flask server at [Flask server](http:://localhost:5000/)
 
 Note: This LLM is not tested to 100%. The LLM sometimes assumes an extra question. Might be due to the prompt template I am using. But I did not have the time to tune it completely.
 
-#### If you do not have make command in the local, then follow the steps mentioned below to setup the project in local.
+#### Setup without Make
+
+If you do not have make command in the local, then follow the steps mentioned below to setup the project in local.
 
 1. If you do not have make command in your local. Then open a terminal window. cd to the directory where the project is cloned and Run the following command
 ```
