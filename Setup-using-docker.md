@@ -8,26 +8,26 @@ Steps to setup the project in local:
 
 1. Open a new terminal window.
 2. copy and paste or execute the following command in the terminal window
-
+```
     make build
-
+```
 3. This process will take around 8 minutes to complete. (Depends on the kind of machine you have)
 4. Once you see the container names and the status as started, you go to [Mage UI](http:://localhost:6789/) to verify if docker has started or not.
 5. Also you can check if all containers of the docker are running fine or not by running the following command
-
+```
     docker-compose ps
-
-    This command will return the status of the containers. The STATUS column in the output should say "Up <time in mins/seconds>" for all containers.
+```
+This command will return the status of the containers. The STATUS column in the output should say "Up <time in mins/seconds>" for all containers.
 
 6. Next run the following command to enter into the streamlit container.
-
+```
     docker-compose exec streamlit bash
-
+```
 7. Run the following command to initialize the database.
-
+```
     python app/prep.py
-
-    - This command creates the database and the tables required.
+```
+This command creates the database and the tables required.
 
 8. Go to your browser and open [Mage UI](http:://localhost:6789/). We need to run the pipeline to build our Knowledge base.
 
