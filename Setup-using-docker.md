@@ -4,7 +4,7 @@ The project uses docker containers to setup the services required. The docker ha
 
 Steps to setup the project in local:
 
-- If you have installed make command mentioned in the home page. Then you can run the following commands to setup the project in local.
+#### If you have installed make command mentioned in the home page. Then you can run the following commands to setup the project in local.
 
     1. Open a new terminal window.
     2. copy and paste or execute the following command in the terminal window
@@ -30,8 +30,60 @@ Steps to setup the project in local:
         - This command creates the database and the tables required.
 
     8. Go to your browser and open [Mage UI](http:://localhost:6789/). We need to run the pipeline to build our Knowledge base.
+
     9. Go to the pipelines tab from the left menu. This should list 2 pipelines.
+
     10. Click on extract_mobile_specifications_data, Click on **Run@once** button. Click on **Run now**. This will start the web scraping process. This takes around 20 - 25 minutes to run. Sit back and relax :) .
+
     11. Once this completes, You can verify, that it would have created a new file in data-extraction folder in the codebase. This repo already contains the data for back up purposes. But if the pipeline runs successfully, then you can check the last modified date of the file to verify the file creation.
 
-- If you do not have make command in the local, then follow the steps mentioned below to setup the project in local.
+    12. Go back to the pipelines tab from the left menu and Click on load_mobile_specs_data_to_elastic pipeline. Click on **Run@once** button. Click on **Run now**. This will start the web scraping process. This takes around 50 minutes to run. Sit back and relax :) . This pipeline indexes the data to Elasticsearch.
+
+    13. Once this pipeline is completed, Open a new terminal window and go to the directory where the project is cloned. Run the following command
+
+        make start_server
+
+    If the above command fails with an error, then execute the following commands one after the other.
+
+        pipenv shell
+        pipenv install --system --deploy
+        python encode_server/input_encoder.py
+
+    This should start a Flask server at [Flask server](http:://localhost:5000/)
+
+    14. Once the flask server has started, You can go to [Streamlit UI](http:://localhost:8501/) to load the UI for bot.
+
+    15. Following are some example prompts that works the best with the LLM.
+
+        - What  are the specifcations of samsung-galaxy-quantum-5
+        - Give the list of all Apple phones present.
+
+Note: This LLM is not tested to 100%. The LLM sometimes assumes an extra question. Might be due to the prompt template I am using. But I did not have the time to tune it completely.
+
+#### If you do not have make command in the local, then follow the steps mentioned below to setup the project in local.
+
+    1. If you do not have make command in your local. Then open a terminal window. cd to the directory where the project is cloned and Run the following command
+
+        docker-compose up -d --build
+
+    The above takes around 10 minutes to build all docker containers. Then follow the instructions in the above section from point 4 to point 12.
+
+    2. Once you complete step 12. You can open a new terminal and run the following commands to start the flask server.
+
+        pipenv shell
+        pipenv install --system --deploy
+        python encode_server/input_encoder.py
+
+    This should start a Flask server at [Flask server](http:://localhost:5000/). Then continue with next steps from Step 14 of above section.
+
+
+Errors to expect:
+
+if the flask server does not start due to torch package issue, then run the following commands to fix it:
+
+    pip uninstall torch
+    pip install torch
+
+Now you can try running the following command to start the Flask server:
+
+    python encode_server/input_encoder.py
