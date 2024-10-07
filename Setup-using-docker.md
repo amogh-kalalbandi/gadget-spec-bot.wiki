@@ -62,7 +62,7 @@ This should start a Flask server at [Flask server](http:://localhost:5000/)
 
 Note: This LLM is not tested to 100%. The LLM sometimes assumes an extra question. Might be due to the prompt template I am using. But I did not have the time to tune it completely.
 
-#### Setup without Make
+#### Setup without Make command
 
 If you do not have make command in the local, then follow the steps mentioned below to setup the project in local.
 
