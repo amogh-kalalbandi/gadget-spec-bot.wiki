@@ -8,6 +8,7 @@ Steps to setup the project in local:
 
     - Open a new terminal window.
     - copy and paste or execute the following command in the terminal window
+
         make build
 
 2. If you do not have make command in the local, then follow the steps mentioned below to setup the project in local.
