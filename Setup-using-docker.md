@@ -9,23 +9,23 @@ Steps to setup the project in local:
 1. Open a new terminal window.
 2. copy and paste or execute the following command in the terminal window
 
-    ```    make build    ```
+    make build
 
 3. This process will take around 8 minutes to complete. (Depends on the kind of machine you have)
 4. Once you see the container names and the status as started, you go to [Mage UI](http:://localhost:6789/) to verify if docker has started or not.
 5. Also you can check if all containers of the docker are running fine or not by running the following command
 
-    ```   docker-compose ps ```
+    docker-compose ps
 
     This command will return the status of the containers. The STATUS column in the output should say "Up <time in mins/seconds>" for all containers.
 
 6. Next run the following command to enter into the streamlit container.
 
-    ```   docker-compose exec streamlit bash ```
+    docker-compose exec streamlit bash
 
 7. Run the following command to initialize the database.
 
-    ``` python app/prep.py  ```
+    python app/prep.py
 
     - This command creates the database and the tables required.
 
@@ -62,19 +62,19 @@ Note: This LLM is not tested to 100%. The LLM sometimes assumes an extra questio
 
 #### If you do not have make command in the local, then follow the steps mentioned below to setup the project in local.
 
-    1. If you do not have make command in your local. Then open a terminal window. cd to the directory where the project is cloned and Run the following command
+1. If you do not have make command in your local. Then open a terminal window. cd to the directory where the project is cloned and Run the following command
 
-        docker-compose up -d --build
+    docker-compose up -d --build
 
-    The above takes around 10 minutes to build all docker containers. Then follow the instructions in the above section from point 4 to point 12.
+The above takes around 10 minutes to build all docker containers. Then follow the instructions in the above section from point 4 to point 12.
 
-    2. Once you complete step 12. You can open a new terminal and run the following commands to start the flask server.
+2. Once you complete step 12. You can open a new terminal and run the following commands to start the flask server.
 
-        pipenv shell
-        pipenv install --system --deploy
-        python encode_server/input_encoder.py
+    pipenv shell
+    pipenv install --system --deploy
+    python encode_server/input_encoder.py
 
-    This should start a Flask server at [Flask server](http:://localhost:5000/). Then continue with next steps from Step 14 of above section.
+This should start a Flask server at [Flask server](http:://localhost:5000/). Then continue with next steps from Step 14 of above section.
 
 
 Errors to expect:
