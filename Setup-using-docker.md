@@ -58,9 +58,9 @@ If the above command fails with an error, then execute the following commands on
     pipenv install --system --deploy
     python encode_server/input_encoder.py
 
-This should start a Flask server at [Flask server](http:://localhost:5000/)
+This should start a Flask server at Flask server - [http:://localhost:5000/]
 
-15. Once the flask server has started, You can go to [Streamlit UI](http:://localhost:8501/) to load the UI for bot.
+15. Once the flask server has started, You can go to Streamlit UI - [http:://localhost:8501/] to load the UI for bot.
 
 16. Following are some example prompts that works the best with the LLM.
 
