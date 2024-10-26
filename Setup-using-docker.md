@@ -48,8 +48,9 @@ This command creates the database and the tables required.
 13. Go back to the pipelines tab from the left menu and Click on load_mobile_specs_data_to_elastic pipeline. Click on **Run@once** button. Click on **Run now**. This will start the web scraping process. This takes around 50 minutes to run. Sit back and relax :) . This pipeline indexes the data to Elasticsearch.
 
 14. Once this pipeline is completed, Open a new terminal window and go to the directory where the project is cloned. Run the following command
-
-    make start_server
+```
+make start_server
+```
 
 If the above command fails with an error, then execute the following commands one after the other.
 
