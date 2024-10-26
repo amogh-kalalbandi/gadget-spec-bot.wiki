@@ -21,4 +21,4 @@ The Documentation is setup as follows:
 
 - [Setup using docker](https://github.com/amogh-kalalbandi/gadget-spec-bot/wiki/Setup-using-docker): This page contains all the steps to setup the project in your local using docker compose
 
-- [RAG Architecture](https://github.com/amogh-kalalbandi/ipl-auction-prediction/wiki/Orchestration): This page explains the flow of the project and the RAG Architecture.
+- [RAG Architecture](https://github.com/amogh-kalalbandi/gadget-spec-bot/wiki/RAG-Architecture): This page explains the flow of the project and the RAG Architecture.
