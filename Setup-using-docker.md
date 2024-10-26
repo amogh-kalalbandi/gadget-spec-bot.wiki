@@ -29,11 +29,11 @@ This command will return the status of the containers. The STATUS column in the 
 
 7. Next run the following command to enter into the streamlit container.
 ```
-    docker-compose exec streamlit bash
+docker-compose exec streamlit bash
 ```
 8. Run the following command to initialize the database.
 ```
-    python app/prep.py
+python app/prep.py
 ```
 This command creates the database and the tables required.
 
