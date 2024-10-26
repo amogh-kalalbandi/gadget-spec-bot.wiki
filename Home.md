@@ -22,6 +22,7 @@ The following are the basic requirements needed in order setup this project in y
 2. `brew install make`. This will install make on macbooks. You can also install make using **choco** for windows, but I have not used it.
     Based on your linux flavour, you can use the corresponding package manager to install make.
 
+3. You can setup this project without using make command. It is not mandatory to use make. It just helps in easier setup of the project
 
 The Documentation is setup as follows:
 
