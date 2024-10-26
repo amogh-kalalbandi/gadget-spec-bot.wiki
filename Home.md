@@ -10,8 +10,8 @@ To give specifications of a specific gadget or to find the best gadget for the g
 ### The main use cases include:
 The Gadget spec bot is a RAG application designed to assist users with their decision to buy a mobile phone according to their desire.
 
-    1. Specifications Listing: Providing specifications of a given mobile phone
-    2. Finding best phone as per a spec requirement: Providing phones which match the spec requirement of the user.
+  1. Specifications Listing: Providing specifications of a given mobile phone
+  2. Finding best phone as per a spec requirement: Providing phones which match the spec requirement of the user.
 
 ### Requirements:
 
