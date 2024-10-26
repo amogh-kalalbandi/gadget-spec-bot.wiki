@@ -102,9 +102,7 @@ Note: This LLM is not tested to 100%. The LLM sometimes assumes an extra questio
 
     - Upload the JSON file from the monitoring folder in the project repo.
 
-    - Once the Dashboard is uploaded, if it does not show any data, then edit one of the visualizations, Edit the query to the following
-
-        SELECT * FROM conversations;
+    - Once the Dashboard is uploaded, if it does not show any data, then click on the 3 dots on the visualizations and click edit. Click on Run query on the bottom panel where you can see the query. This should show the data.
 
     - Run the query to check if data is getting loaded, then change the query back to what it was to see the data getting loaded.
 
