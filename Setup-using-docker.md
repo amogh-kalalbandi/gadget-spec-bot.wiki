@@ -69,7 +69,7 @@ This should start a Flask server at Flask server - [http:://localhost:5000/]
 
 Note: This LLM is not tested to 100%. The LLM sometimes assumes an extra question. Might be due to the prompt template I am using. But I did not have the time to tune it completely.
 
-17. Finally you can see the grafana dashboard at this URL [Grafana](http:://localhost:3000/). Change the password to your liking and login to the dashboard.
+17. Finally you can see the grafana dashboard at this URL Grafana - (http:://localhost:3000/). Change the password to your liking and login to the dashboard.
 
 18. Navigate to dashboards from the left menu. then follow the process to import a new dashboard
 
